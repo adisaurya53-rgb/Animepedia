@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tensura Wiki</title>
+  <style>
+    body { font-family: Arial, sans-serif; line-height: 1.6; margin: 20px; }
+    nav { background: #333; padding: 10px; }
+    nav a { color: white; margin: 0 10px; text-decoration: none; }
+    h1, h2, h3 { color: #2c3e50; }
+    .section { margin-bottom: 40px; }
+    footer { background: #f4f4f4; padding: 10px; text-align: center; }
+  </style>
+</head>
+<body>
+
+  <!-- INTRO SECTION -->
+  <header>
+    <h1>Tensei Shitara Slime Datta Ken (Tensura) Wiki</h1>
+    <p>Welcome to the Tensura Wiki — a comprehensive guide to Rimuru Tempest’s world.</p>
+  </header>
+
+  <nav>
+    <a href="#intro">Intro</a>
+    <a href="#body">Body</a>
+    <a href="#conclusion">Conclusion</a>
+  </nav>
+
+  <!-- INTRO -->
+  <section id="intro" class="section">
+    <h2>Introduction</h2>
+    <p>
+      Tensura, short for <em>Tensei Shitara Slime Datta Ken</em>, is a Japanese light novel series by Fuse. 
+      It tells the story of Satoru Mikami, reincarnated as Rimuru Tempest, a slime who rises to power in a fantasy world.
+    </p>
+    <p>
+      This wiki is designed to provide a structured overview of the lore, characters, factions, and adaptations, 
+      organized into Intro, Body, and Conclusion sections for clarity.
+    </p>
+  </section>
+
+  <!-- BODY -->
+  <section id="body" class="section">
+    <h2>Body</h2>
+
+    <article>
+      <h3>Main Characters</h3>
+      <p><strong>Rimuru Tempest:</strong> The protagonist, evolving from a slime into a Demon Lord.</p>
+      <p><strong>Shizu:</strong> A summoned Japanese woman whose legacy shapes Rimuru’s journey.</p>
+      <p><strong>Benimaru:</strong> A Kijin warrior and Rimuru’s trusted general.</p>
+    </article>
+
+    <article>
+      <h3>Worldbuilding</h3>
+      <p>
+        The Tensura universe is filled with diverse races, nations, and magical systems. 
+        From the Jura Tempest Federation to the Demon Lords, the story explores diplomacy, war, and coexistence.
+      </p>
+    </article>
+
+    <article>
+      <h3>Factions & Nations</h3>
+      <ul>
+        <li>Jura Tempest Federation — Rimuru’s nation of monsters.</li>
+        <li>Dwargon — The Dwarven Kingdom.</li>
+        <li>Farmus Kingdom — A human nation opposing Tempest.</li>
+        <li>Holy Empire of Ruberios — A powerful religious empire.</li>
+      </ul>
+    </article>
+
+    <article>
+      <h3>Skills & Abilities</h3>
+      <p>
+        Rimuru’s <em>Predator</em> skill allows him to absorb and analyze abilities, 
+        while <em>Raphael</em> provides near-omniscient guidance. 
+        Other characters wield unique Ultimate Skills that define their power.
+      </p>
+    </article>
+
+    <article>
+      <h3>Media Adaptations</h3>
+      <p>
+        Tensura has been adapted into manga, anime, and spin-offs like <em>The Slime Diaries</em>. 
+        The anime by Eight Bit studio has gained global popularity.
+      </p>
+    </article>
+  </section>
+
+  <!-- CONCLUSION -->
+  <section id="conclusion" class="section">
+    <h2>Conclusion</h2>
+    <p>
+      Tensura is more than just a reincarnation story — it’s a tale of leadership, diplomacy, and evolution. 
+      Rimuru Tempest’s journey from an ordinary slime to a world-shaping Demon Lord captures themes of unity, 
+      coexistence, and the pursuit of peace.
+    </p>
+    <p>
+      This wiki serves as a foundation for deeper exploration. Expanding each section with detailed lore, 
+      biographies, and episode summaries will help reach the 20,000-word goal.
+    </p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Tensura Wiki Project. Fan-made content for educational purposes.</p>
+  </footer>
+
+</body>
+</html>
